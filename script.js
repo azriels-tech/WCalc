@@ -1,3 +1,5 @@
 let result = document.getElementById('result')
 
-let button7 = document.getElementById('num7')
+function changeValue(input){
+	result.value += input;
+}

@@ -7,25 +7,25 @@
 <body>
 	<div class="container">
 		<div class="display">
-			<p id="result">0</p>
+			<input id="result" readonly>
 		</div>
 		<div class="buttons">
-			<button id="num0">0</button>
-			<button id="num1">1</button>
-			<button id="num2">2</button>
-			<button id="num3">3</button>
-			<button id="num4">4</button>
-			<button id="num5">5</button>
-			<button id="num6">6</button>
-			<button id="num7">7</button>
-			<button id="num8">8</button>
-			<button id="num9">9</button>
-			<button id="add">+</button>
-			<button id="min">-</button>
-			<button id="multi*">*</button>
-			<button id="divide">/</button>
-			<button id="equal">=</button>
-			<button id="c">C</button>
+			<button onClick="changeValue('0')" id="num0">0</button>
+			<button onClick="changeValue('1')" id="num1">1</button>
+			<button onClick="changeValue('2')" id="num2">2</button>
+			<button onClick="changeValue('3')" id="num3">3</button>
+			<button onClick="changeValue('4')" id="num4">4</button>
+			<button onClick="changeValue('5')" id="num5">5</button>
+			<button onClick="changeValue('6')" id="num6">6</button>
+			<button onClick="changeValue('7')" id="num7">7</button>
+			<button onClick="changeValue('8')" id="num8">8</button>
+			<button onClick="changeValue('9')" id="num9">9</button>
+			<button onClick="changeValue('+')" id="add">+</button>
+			<button onClick="changeValue('-')" id="min">-</button>
+			<button onClick="changeValue('*')" id="multi*">*</button>
+			<button onClick="changeValue('/')" id="divide">/</button>
+			<button onClick="calculate()" id="equal">=</button>
+			<button onClick="clear()" id="c">C</button>
 		</div>
 	</div>
 	<script src="script.js"></script>
