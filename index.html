@@ -7,7 +7,7 @@
 <body>
 	<div class="container">
 		<div class="display">
-			<input id="result" readonly>
+			<input id="result" class="result" readonly>
 		</div>
 		<div class="buttons">
 			<button onClick="changeValue('0')" id="num0">0</button>
@@ -25,7 +25,7 @@
 			<button onClick="changeValue('*')" id="multi*">*</button>
 			<button onClick="changeValue('/')" id="divide">/</button>
 			<button onClick="calculate()" id="equal">=</button>
-			<button onClick="clear()" id="c">C</button>
+			<button onClick="clearDisplay()" id="c">C</button>
 		</div>
 	</div>
 	<script src="script.js"></script>
